@@ -1,0 +1,6 @@
+{
+  "name": "Event Performance Script Generator",
+  "description": "Công cụ sáng tạo, lên ý tưởng và tạo kịch bản chi tiết cho các tiết mục biểu diễn trong sự kiện theo chủ đề.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
